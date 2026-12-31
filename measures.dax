@@ -1,0 +1,4 @@
+Total Sales = SUM(financials[ Sales])
+Total Profit = SUM(financials[Profit])
+Total Units = SUM(financials[Units Sold])
+Profit Margin % = DIVIDE([Total Profit], [Total Sales])
